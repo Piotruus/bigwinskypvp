@@ -1,0 +1,21 @@
+name: BigWin
+version: 1.0.0
+main: pl.firestar.bigwin.BigWinPlugin
+api-version: '1.21'
+author: FIRESTAR
+description: Gwiazdka BigWin - losowy drop z panelem administracyjnym
+commands:
+  bigwin:
+    description: Glowna komenda BigWin
+    aliases: [bw]
+    usage: /bigwin
+permissions:
+  bigwin.admin:
+    description: Panel administracyjny i komendy BigWin
+    default: op
+  bigwin.use:
+    description: Otwieranie gwiazdek BigWin
+    default: true
+  bigwin.preview:
+    description: Podglad dropow gwiazdki
+    default: true

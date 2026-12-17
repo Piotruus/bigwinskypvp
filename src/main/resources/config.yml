@@ -1,0 +1,70 @@
+# ===== BigWin - konfiguracja =====
+# Kolory: &a &6 &l itd.
+
+prefix: "&6&lBigWin &8» &7"
+
+# Domyslna waga nowo dodanego dropu w panelu
+default-drop-weight: 1.0
+
+# Klikniecie gwiazdki w skrzyni/GUI (np. crate) otwiera podglad dropow.
+# Admin (bigwin.admin) moze przeniesc gwiazdke z skrzyni uzywajac SHIFT+klik.
+container-click-preview: true
+
+# Wyglad itemu (lore). Nazwa, material i CustomModelData sa ustawiane per gwiazdka w panelu.
+item:
+  lore:
+    - ""
+    - "&7Kliknij &fPPM &7aby otworzyc i wylosowac nagrode"
+    - "&7Kliknij &fLPM &7aby zobaczyc mozliwe nagrody"
+    - ""
+    - "&6&lBigWin"
+
+# Ogloszenie na srodku ekranu dla WSZYSTKICH graczy
+# Placeholdery: %player%  %drop%  %star%
+announce:
+  title: "&f&lGracz &f%player% &6&lBigWin"
+  subtitle: "&7trafil &f%drop%"
+  times:        # w tickach (20 ticków = 1s)
+    fade-in: 10
+    stay: 80
+    fade-out: 20
+  sound:
+    enabled: true
+    name: "entity.player.levelup"
+    volume: 1.0
+    pitch: 1.0
+  chat:         # opcjonalnie dodatkowa wiadomosc na czacie
+    enabled: false
+    message: "&6&lBigWin &8» &f%player% &7trafil &f%drop%"
+
+preview:
+  title: "&6&lBigWin &8» &7Mozliwe nagrody"
+  show-chances: true
+
+messages:
+  no-permission: "&cNie masz uprawnien."
+  only-player: "&cTa komenda jest tylko dla graczy."
+  unknown-star: "&cNie ma takiej gwiazdki. Lista: &f/bigwin list"
+  unknown-player: "&cGracz nie jest online."
+  invalid-number: "&cNieprawidlowa liczba."
+  invalid-id: "&cID moze zawierac tylko a-z, 0-9, _ oraz -"
+  star-exists: "&cGwiazdka o takim ID juz istnieje."
+  star-created: "&aUtworzono gwiazdke &f{id}&a. Dodaj dropy w panelu: &f/bigwin edit {id}"
+  star-deleted: "&aUsunieto gwiazdke &f{id}&a."
+  given: "&aDano &f{amount}x &agwiazdke &f{id} &agraczowi &f{player}&a."
+  received: "&7Otrzymales gwiazdke &6&lBigWin&7."
+  no-drops: "&cTa gwiazdka nie ma jeszcze zadnych dropow."
+  drops-full: "&cMaksymalnie 45 dropow na jedna gwiazdke."
+  need-item: "&cTrzymaj przedmiot w rece."
+  drop-added: "&aDodano drop z komenda."
+  rolled: "&aWylosowano nagrode dla &f{player}&a."
+  test-roll: "&7Wylosowano (test, bez nagrody): "
+  reloaded: "&aPrzeladowano konfiguracje i gwiazdki."
+  input-saved: "&aZapisano."
+  input-cancelled: "&7Anulowano."
+  input-name: "&eWpisz na czacie nowa nazwe gwiazdki (kolory &6&&e dzialaja) lub &fanuluj&e."
+  input-model: "&eWpisz na czacie liczbe CustomModelData lub &fanuluj&e."
+  input-weight: "&eWpisz na czacie wage dropu (np. 5 albo 0.5) lub &fanuluj&e."
+  input-dropname: "&eWpisz nazwe dropu do ogloszenia (np. &6&lKlucz) albo &f- &eaby uzyc nazwy itemu, lub &fanuluj&e."
+  shift-delete: "&cAby usunac gwiazdke, kliknij z &fSHIFT&c."
+  editor-help: "&6&lPanel: &7Kliknij przedmiot ze SWOJEGO ekwipunku aby dodac go jako drop. Na dropie: &fLPM/PPM &7= waga +1/-1, &fSHIFT &7= +-10, &fQ &7= usun, &fF &7= wpisz wage, &fCTRL+Q &7= nazwa w ogloszeniu."
